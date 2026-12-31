@@ -1,0 +1,58 @@
+
+.student-dashboard {
+  padding: 30px;
+}
+
+.student-heading {
+  margin-bottom: 30px;
+}
+
+.student-dashboard h1 {
+  color: #202b46;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.student-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.student-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  border: 1px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.student-stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.student-stat-card h3 {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.student-stat-card h2 {
+  color: #4b49ac;
+  font-size: 27px;
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 650px) {
+  .student-dashboard {
+    padding: 20px;
+  }
+
+  .student-stats {
+    grid-template-columns: 1fr;
+  }
+}

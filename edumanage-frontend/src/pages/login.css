@@ -1,0 +1,151 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  font-family: Arial, sans-serif;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  padding: 38px 40px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(31, 41, 100, 0.13);
+}
+
+.back-home {
+  display: block;
+  color: #5145cd;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.back-home:hover {
+  color: #3729a8;
+  text-decoration: underline;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #202b46;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.login-description {
+  text-align: center;
+  color: #777;
+  font-size: 15px;
+  margin: 0 0 28px;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.login-box label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 9px;
+  margin-top: 17px;
+}
+
+.login-box select,
+.login-box input {
+  width: 100%;
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #333;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.login-box select:focus,
+.login-box input:focus {
+  border-color: #5145cd;
+  box-shadow: 0 0 0 3px rgba(81, 69, 205, 0.12);
+}
+
+.login-message {
+  color: #dc2626;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-submit {
+  width: 100%;
+  height: 53px;
+  margin-top: 28px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #5145cd, #4935df);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-submit:hover {
+  background: linear-gradient(135deg, #4033b5, #3825c5);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(81, 69, 205, 0.25);
+}
+
+.login-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-note {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin: 25px 0 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .login-page {
+    padding: 20px 15px;
+  }
+
+  .login-box {
+    padding: 30px 22px;
+  }
+
+  .login-subtitle {
+    font-size: 21px;
+  }
+
+  .login-description {
+    font-size: 14px;
+  }
+
+  .login-box label {
+    font-size: 14px;
+  }
+}

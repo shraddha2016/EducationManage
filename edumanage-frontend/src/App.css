@@ -1,0 +1,545 @@
+
+/* ==============================
+   GLOBAL
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #f4f6fb;
+}
+
+/* ==============================
+   ADMIN LAYOUT
+============================== */
+
+.app-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  min-height: 100vh;
+  background: #172554;
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 27px;
+  margin-bottom: 45px;
+  color: white;
+}
+
+.menu-title {
+  color: #a5b4fc;
+  font-size: 12px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar a {
+  color: #dbeafe;
+  text-decoration: none;
+  padding: 13px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+/* ==============================
+   TOPBAR
+============================== */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.topbar h2 {
+  color: #172554;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.topbar p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #334155;
+  font-weight: bold;
+}
+
+.profile-icon {
+  background: #2563eb;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==============================
+   COMMON PAGE
+============================== */
+
+.page-content {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.page-content h1 {
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.page-content > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* ==============================
+   TABLES
+============================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+th {
+  background: #eaf0ff;
+  color: #172554;
+}
+
+td button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.add-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* ==============================
+   COMMON FORMS
+============================== */
+
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-card input,
+.form-card select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+/* ==============================
+   HOME LANDING PAGE
+============================== */
+
+.home-page {
+  width: 100%;
+  background: white;
+  color: #172554;
+}
+
+.home-navbar {
+  min-height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.home-navbar h2 {
+  color: #2563eb;
+  font-size: 27px;
+}
+
+.home-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.home-links a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.home-links a:hover {
+  color: #2563eb;
+}
+
+.home-links .login-btn {
+  background: #2563eb;
+  color: white;
+  padding: 11px 25px;
+  border-radius: 7px;
+}
+
+.home-links .login-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Hero Section */
+
+.hero-section {
+  min-height: 520px;
+  padding: 75px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: linear-gradient(120deg, #eff6ff, white);
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-tag {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 22px 0;
+  color: #172554;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-btn:hover {
+  background: #1d4ed8;
+}
+
+.hero-image {
+  width: 350px;
+  height: 300px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(37,99,235,0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-icon {
+  font-size: 95px;
+  margin-bottom: 15px;
+}
+
+.hero-image h2 {
+  color: #2563eb;
+  font-size: 26px;
+}
+
+.hero-image p {
+  color: #64748b;
+  margin-top: 10px;
+}
+
+/* About */
+
+.about-section {
+  padding: 85px 15%;
+  text-align: center;
+}
+
+.about-section h2,
+.features-section h2,
+.contact-section h2 {
+  font-size: 32px;
+  color: #172554;
+  margin-bottom: 22px;
+}
+
+.about-section p {
+  max-width: 850px;
+  margin: auto;
+  color: #64748b;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* Features */
+
+.features-section {
+  padding: 80px 8%;
+  text-align: center;
+  background: #f8faff;
+}
+
+.section-subtitle {
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px 22px;
+  border-radius: 13px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(37,99,235,0.12);
+}
+
+.feature-card span {
+  font-size: 40px;
+}
+
+.feature-card h3 {
+  color: #1e40af;
+  margin: 18px 0 12px;
+}
+
+.feature-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* Contact */
+
+.contact-section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.contact-section p {
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.contact-info {
+  margin-top: 25px;
+}
+
+/* Footer */
+
+.home-footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.home-footer h2 {
+  color: #93c5fd;
+  margin-bottom: 12px;
+}
+
+.home-footer p {
+  color: #cbd5e1;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 210px;
+    padding: 20px 12px;
+  }
+
+  .main-content {
+    padding: 15px;
+  }
+
+  .home-navbar {
+    padding: 20px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .home-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 50px 25px;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 35px;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .about-section {
+    padding: 55px 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .logo {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .sidebar nav {
+    gap: 5px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 15px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+}

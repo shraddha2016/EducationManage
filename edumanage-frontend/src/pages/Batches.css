@@ -1,0 +1,388 @@
+
+/* =====================================
+   BATCHES MAIN PAGE
+===================================== */
+
+.batches-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+  padding: 10px 0;
+  box-sizing: border-box;
+}
+
+/* Main Title */
+
+.batches-page .batches-main-title {
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 0;
+  color: #172554;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* Top Buttons */
+
+.batches-page .batch-top-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  width: 100%;
+  margin-bottom: 22px;
+}
+
+.batches-page .create-batch-btn,
+.batches-page .assign-main-btn {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.batches-page .create-batch-btn {
+  background: #2563eb;
+}
+
+.batches-page .create-batch-btn:hover {
+  background: #1d4ed8;
+}
+
+.batches-page .assign-main-btn {
+  background: #16a34a;
+}
+
+.batches-page .assign-main-btn:hover {
+  background: #15803d;
+}
+
+/* =====================================
+   BATCH TABLE
+===================================== */
+
+.batches-page .batch-table-card {
+  width: 100%;
+  padding: 24px;
+  margin: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+.batches-page .batch-table-card h2 {
+  margin: 0 0 20px;
+  color: #172554;
+  font-size: 20px;
+}
+
+.batches-page .table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.batches-page .batch-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.batches-page .batch-table th {
+  padding: 15px 13px;
+  background: #172554;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.batches-page .batch-table td {
+  padding: 15px 13px;
+  color: #334155;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.batches-page .batch-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Status */
+
+.batches-page .batch-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.batches-page .batch-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.batches-page .batch-status.completed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Action Buttons */
+
+.batches-page .batch-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.batches-page .batch-edit-btn,
+.batches-page .batch-delete-btn {
+  padding: 8px 13px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.batches-page .batch-edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.batches-page .batch-delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.batches-page .batch-empty {
+  padding: 25px;
+  text-align: center !important;
+  color: #64748b !important;
+}
+
+/* =====================================
+   CREATE / EDIT / ASSIGN PAGE
+===================================== */
+
+.batches-page .batch-form-page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.batches-page .batch-form-page > h1 {
+  width: 100%;
+  margin: 0 0 22px;
+  color: #172554;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.batches-page .batch-form-card {
+  width: 100%;
+  max-width: 850px;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+/* Form Grid */
+
+.batches-page .batch-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.batches-page .batch-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.batches-page .batch-input-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.batches-page .batch-input-group input,
+.batches-page .batch-input-group select {
+  width: 100%;
+  height: 45px;
+  padding: 10px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.batches-page .batch-input-group input:focus,
+.batches-page .batch-input-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Form Buttons */
+
+.batches-page .batch-form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.batches-page .batch-save-btn,
+.batches-page .batch-back-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.batches-page .batch-save-btn {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.batches-page .batch-save-btn:hover {
+  background: #1d4ed8;
+}
+
+.batches-page .batch-save-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.batches-page .batch-back-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.batches-page .batch-back-btn:hover {
+  background: #cbd5e1;
+}
+
+/* =====================================
+   ASSIGN STUDENTS PAGE
+===================================== */
+
+.batches-page .assigned-heading {
+  margin: 22px 0 15px;
+  color: #172554;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.batches-page .assigned-student-list {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.batches-page .assigned-student {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  box-sizing: border-box;
+}
+
+.batches-page .assigned-student strong {
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.batches-page .assigned-student p {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.batches-page .batch-info {
+  margin: 12px 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.batches-page .batch-divider {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #e2e8f0;
+}
+
+.batches-page .assign-submit-btn {
+  margin-top: 5px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+  .batches-page .batch-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .batches-page .batch-form-card {
+    padding: 20px;
+  }
+
+  .batches-page .batch-table-card {
+    padding: 15px;
+  }
+
+  .batches-page .batch-top-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .batches-page .batch-form-page > h1,
+  .batches-page .batches-main-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .batches-page .batch-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .batches-page .batch-form-actions button {
+    width: 100%;
+  }
+
+  .batches-page .assigned-student {
+    align-items: flex-start;
+  }
+}

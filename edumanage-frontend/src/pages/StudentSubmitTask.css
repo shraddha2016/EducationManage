@@ -1,0 +1,108 @@
+
+.student-submit-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px;
+  box-sizing: border-box;
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+}
+
+.student-submit-page h1 {
+  color: #202b46;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.student-submit-page > p {
+  color: #777;
+  margin: 0 0 30px;
+}
+
+.student-submit-container {
+  width: 100%;
+  max-width: 750px;
+  margin: 35px auto;
+  background: white;
+  padding: 35px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.student-submit-container h2 {
+  color: #202b46;
+  font-size: 22px;
+  margin: 0 0 28px;
+  text-align: center;
+}
+
+.student-submit-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 23px;
+}
+
+.student-submit-field label {
+  color: #444;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.student-submit-field select,
+.student-submit-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dcdfe8;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  outline: none;
+}
+
+.student-submit-field select:focus,
+.student-submit-field textarea:focus {
+  border-color: #4b49ac;
+}
+
+.student-submit-field textarea {
+  resize: vertical;
+}
+
+.student-submit-btn {
+  display: block;
+  width: 100%;
+  background: #4b49ac;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-submit-btn:hover {
+  background: #39378f;
+}
+
+.student-submit-message {
+  margin-top: 18px;
+  color: #21834b;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .student-submit-page {
+    padding: 20px 15px;
+  }
+
+  .student-submit-container {
+    padding: 22px;
+    margin: 25px auto;
+  }
+}

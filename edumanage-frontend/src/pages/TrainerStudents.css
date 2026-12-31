@@ -1,0 +1,72 @@
+
+.trainer-students-page {
+  padding: 25px;
+  width: 100%;
+}
+
+.trainer-students-page h1 {
+  color: #202b46;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.trainer-students-page > p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.trainer-students-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.trainer-students-table-section h2 {
+  color: #202b46;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.trainer-students-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.trainer-students-table-container table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.trainer-students-table-container th {
+  background: #f3f4fa;
+  color: #444;
+  padding: 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.trainer-students-table-container td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+  font-size: 14px;
+}
+
+.trainer-student-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trainer-student-status.active {
+  background: #e4f8eb;
+  color: #168344;
+}
+
+.trainer-student-status.inactive {
+  background: #ffe8e8;
+  color: #c0392b;
+}

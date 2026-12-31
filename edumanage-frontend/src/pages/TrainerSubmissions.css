@@ -1,0 +1,193 @@
+
+.trainer-submissions-page {
+  padding: 25px;
+  width: 100%;
+}
+
+.trainer-submissions-page h1 {
+  color: #202b46;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.trainer-submissions-page > p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.trainer-submission-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.trainer-submission-card,
+.trainer-submission-table-section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+  border: 1px solid #eee;
+}
+
+.trainer-submission-card h3 {
+  color: #777;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.trainer-submission-card h2 {
+  color: #4b49ac;
+  font-size: 29px;
+  margin-top: 12px;
+}
+
+.trainer-submission-table-section h2 {
+  color: #202b46;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.trainer-submission-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.trainer-submission-table-container table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+.trainer-submission-table-container th {
+  background: #f3f4fa;
+  color: #444;
+  padding: 15px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.trainer-submission-table-container td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+  font-size: 14px;
+}
+
+.trainer-submission-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trainer-submission-status.pending {
+  background: #fff4d6;
+  color: #b7791f;
+}
+
+.trainer-submission-status.evaluated {
+  background: #e4f8eb;
+  color: #168344;
+}
+
+.trainer-evaluate-btn {
+  background: #4b49ac;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.trainer-submission-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 15px;
+}
+
+.trainer-submission-modal {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 450px;
+  max-width: 100%;
+}
+
+.trainer-submission-modal h2 {
+  color: #202b46;
+  margin-bottom: 20px;
+}
+
+.trainer-submission-modal p {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.trainer-submission-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.trainer-submission-modal label {
+  color: #444;
+  font-weight: 600;
+}
+
+.trainer-submission-modal input,
+.trainer-submission-modal textarea {
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.trainer-submission-modal-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.trainer-submission-modal-buttons button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  background: #4b49ac;
+  cursor: pointer;
+}
+
+.trainer-submission-modal-buttons button:last-child {
+  background: #777;
+}
+
+@media (max-width: 750px) {
+  .trainer-submission-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+.trainer-grade-badge {
+  display: inline-block;
+  background: #eeeaff;
+  color: #4b49ac;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.trainer-submission-modal input[readonly] {
+  background: #f3f4fa;
+  color: #4b49ac;
+  font-weight: 700;
+  cursor: not-allowed;
+}
